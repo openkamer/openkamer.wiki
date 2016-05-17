@@ -1,6 +1,16 @@
+# openkamer wiki
 Welcome to the openkamer wiki!
 
-Useful links:
+Feel free to edit this wiki. Use it as a shared notebook.
+
+#### Wikidata
+- https://www.wikidata.org
+- [API doc](https://www.wikidata.org/w/api.php)
+- search example: https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q275441
+- get sitelinks example: https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q42&props=sitelinks
+- https://www.wikidata.org/wiki/Wikidata:Tools/External_tools
+
+#### Useful links:
 - http://www.tweedekamer.nl
 - http://www.parlement.com
 - [Parlementair Documentatie Centrum, Universiteit Leiden](http://www.parlementairdocumentatiecentrum.nl)
