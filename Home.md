@@ -15,3 +15,4 @@ Feel free to edit this wiki. Use it as a shared notebook.
 - http://www.parlement.com
 - [Parlementair Documentatie Centrum, Universiteit Leiden](http://www.parlementairdocumentatiecentrum.nl)
 - [Documentatiecentrum Nederlandse Politieke Partijen, Universiteit Groningen](http://dnpp.ub.rug.nl/dnpp/)
+- registers voor kamerleden (reizen/nevenfuncties/geschenken) https://www.tweedekamer.nl/kamerleden/openbare_registers
