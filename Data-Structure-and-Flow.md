@@ -1,4 +1,4 @@
-# Data structure and flow
+# Data Structure and Flow
 
 #### Data Flow (Concept)
 [[https://github.com/openkamer/openkamer/blob/master/docs/data_flow.png|alt=octocat]]
