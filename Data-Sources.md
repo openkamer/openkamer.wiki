@@ -1,5 +1,11 @@
 Tweede Kamer Documents,
-- Wetsvoorstellen
+
+| Type | officielebekendmakingen.nl |
+|----------|:-------------:|
+| Wetsvoorstellen | X |
+| | |
+| | |
+| | |
 - Amendementen
 - Moties
 - Kamervragen
