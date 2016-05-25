@@ -10,10 +10,14 @@ Feel free to edit this wiki. Use it as a shared notebook.
 - get sitelinks example: https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q42&props=sitelinks
 - https://www.wikidata.org/wiki/Wikidata:Tools/External_tools
 
-#### Useful links:
+#### Useful links
 - http://www.tweedekamer.nl
 - http://www.parlement.com
 - [Parlementair Documentatie Centrum, Universiteit Leiden](http://www.parlementairdocumentatiecentrum.nl)
 - [Documentatiecentrum Nederlandse Politieke Partijen, Universiteit Groningen](http://dnpp.ub.rug.nl/dnpp/)
 - registers voor kamerleden (reizen/nevenfuncties/geschenken) https://www.tweedekamer.nl/kamerleden/openbare_registers
-- kamerstukken in html (geen vergaderingen en stemmingsuitslagen) https://zoek.officielebekendmakingen.nl/dossier/34220
+- kamerstukken in html (stemmingsuitslagen) https://zoek.officielebekendmakingen.nl/dossier/34220
+- [Regelement van Orde](https://www.tweedekamer.nl/over_de_tweede_kamer/reglement_tweede_kamer)
+
+#### Similar projects
+- https://haagsefeiten.nl/ (not free and open, for-profit)
