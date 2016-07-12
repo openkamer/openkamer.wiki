@@ -21,3 +21,4 @@ Feel free to edit this wiki. Use it as a shared notebook.
 
 #### Similar projects
 - https://haagsefeiten.nl/ (not free and open, for-profit)
+- https://1848.nl
