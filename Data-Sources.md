@@ -1,7 +1,7 @@
 #### Tweede Kamer Documents
 
 | Type | [officielebekendmakingen.nl](https://zoek.officielebekendmakingen.nl/zoeken) | link | scraper |
-|----------|-------------|----------|------|
+|----------|:-------------:|----------|------|
 | Wetsvoorstellen | x | | |
 | Amendementen | x | | |
 | Brieven regering | x | | |
