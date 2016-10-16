@@ -2,7 +2,9 @@
 
 | Type | [offbemakingen.nl](https://zoek.officielebekendmakingen.nl/zoeken) | link | scraper |
 |----------|:-------------:|--------|:----:|
-| Wetsvoorstellen | x | | x |
+| Wetsvoorstellen (regering) | x | | x |
+| Wetsvoorstellen (initiatief) | x | | x |
+| Begrotingswetsvoorstellen | x | | |
 | Amendementen | x | | x |
 | Brieven regering | x | | x |
 | Moties | x | | x |
