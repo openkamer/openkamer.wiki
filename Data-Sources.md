@@ -2,9 +2,9 @@
 
 | Type | [offbemakingen.nl](https://zoek.officielebekendmakingen.nl/zoeken) | link | scraper |
 |----------|:-------------:|--------|:----:|
-| Wetsvoorstellen (regering) | x | | x |
-| Wetsvoorstellen (initiatief) | x | | x |
-| Begrotingswetsvoorstellen | x | | |
+| Wetsvoorstellen (regering) | x | [tk.nl link](https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen?qry=%2A&fld_tk_categorie=Kamerstukken&fld_tk_subcategorie=Wetsvoorstellen&fld_tk_subsubcategorie=Wetsvoorstellen+regering&srt=date%3Adesc%3Adate&clusterName=Wetsvoorstellen+regering&Type=Wetsvoorstellen&sta=1) | x |
+| Wetsvoorstellen (initiatief) | x | [tk.nl link](https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen?qry=%2A&fld_tk_categorie=Kamerstukken&fld_tk_subcategorie=Wetsvoorstellen&srt=date%3Adesc%3Adate&Type=Wetsvoorstellen&sta=1&fld_tk_subsubcategorie=Initiatiefwetsvoorstellen&clusterName=Initiatiefwetsvoorstellen) | x |
+| Begrotingswetsvoorstellen | x | [tk.nl link](https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen?qry=%2A&fld_tk_categorie=Kamerstukken&fld_tk_subcategorie=Wetsvoorstellen&srt=date%3Adesc%3Adate&Type=Wetsvoorstellen&sta=1&fld_tk_subsubcategorie=Begrotingswetsvoorstellen&clusterName=Begrotingswetsvoorstellen) | |
 | Amendementen | x | | x |
 | Brieven regering | x | | x |
 | Moties | x | | x |
