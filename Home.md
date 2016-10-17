@@ -22,3 +22,8 @@ Feel free to edit this wiki. Use it as a shared notebook.
 #### Similar projects
 - https://haagsefeiten.nl/ (not free and open, for-profit)
 - https://1848.nl
+
+#### Related
+- http://www.nrc.nl/nieuws/2008/06/28/laat-via-internet-weten-wat-u-denkt-op-weg-naar-politiek-11564410-a984823
+- https://www.unwind.nl/en/projecthighlights/45/openkamertv/
+- http://www.digitalepioniers.nl/projecten/Open-Kamer/141/
