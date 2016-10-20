@@ -22,6 +22,7 @@ Feel free to edit this wiki. Use it as a shared notebook.
 #### Similar projects
 - https://haagsefeiten.nl/ (not free and open, for-profit)
 - https://1848.nl
+- https://www.parlementairemonitor.nl/ (not free and open, for-profit)
 
 #### Related
 - http://www.nrc.nl/nieuws/2008/06/28/laat-via-internet-weten-wat-u-denkt-op-weg-naar-politiek-11564410-a984823
