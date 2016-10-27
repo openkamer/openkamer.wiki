@@ -18,6 +18,7 @@ Feel free to edit this wiki. Use it as a shared notebook.
 - registers voor kamerleden (reizen/nevenfuncties/geschenken) https://www.tweedekamer.nl/kamerleden/openbare_registers
 - kamerstukken in html (stemmingsuitslagen) https://zoek.officielebekendmakingen.nl/dossier/34220
 - [Regelement van Orde](https://www.tweedekamer.nl/over_de_tweede_kamer/reglement_tweede_kamer)
+- http://www.opengovguide.com -  a resource for people working to make their governments more transparent, responsive, accountable and effective.
 
 #### Similar projects
 - https://haagsefeiten.nl/ (not free and open, for-profit)
