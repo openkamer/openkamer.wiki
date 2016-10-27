@@ -21,7 +21,8 @@ Feel free to edit this wiki. Use it as a shared notebook.
 - http://www.opengovguide.com -  a resource for people working to make their governments more transparent, responsive, accountable and effective.
 
 #### Similar projects
-- https://haagsefeiten.nl/ (not free and open, for-profit)
+- https://haagsefeiten.nl/ (not free and open, for-profit, part of http://politicalinzights.com/)
+- http://politicalinzights.com
 - https://1848.nl
 - https://www.parlementairemonitor.nl/ (not free and open, for-profit)
 
