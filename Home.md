@@ -6,6 +6,7 @@ Feel free to edit this wiki. Use it as a shared notebook.
 #### Wikidata
 - https://www.wikidata.org
 - [API doc](https://www.wikidata.org/w/api.php)
+- [SPARQL query API doc](https://www.mediawiki.org/wiki/Wikidata_query_service/User_Manual#SPARQL_endpoint)
 - search example: https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q275441
 - get sitelinks example: https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q42&props=sitelinks
 - https://www.wikidata.org/wiki/Wikidata:Tools/External_tools
