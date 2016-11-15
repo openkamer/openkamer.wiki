@@ -11,6 +11,7 @@ Feel free to edit this wiki. Use it as a shared notebook.
 - get sitelinks example: https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q42&props=sitelinks
 - https://www.wikidata.org/wiki/Wikidata:Tools/External_tools
 - parliament members: https://www.wikidata.org/wiki/User:Sjoerddebruin/Dutch_politics/Tweede_Kamer
+- parliament data before 1995: http://www.statengeneraaldigitaal.nl/ 
 
 #### Useful links
 - http://www.tweedekamer.nl
