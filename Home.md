@@ -23,7 +23,6 @@ Feel free to edit this wiki. Use it as a shared notebook.
 - [Regelement van Orde](https://www.tweedekamer.nl/over_de_tweede_kamer/reglement_tweede_kamer)
 - http://www.opengovguide.com -  a resource for people working to make their governments more transparent, responsive, accountable and effective.
 
-
 #### Similar projects
 - https://haagsefeiten.nl/ (not free and open, for-profit, part of http://politicalinzights.com/)
 - http://politicalinzights.com
@@ -31,9 +30,11 @@ Feel free to edit this wiki. Use it as a shared notebook.
 - https://www.parlementairemonitor.nl/ (not free and open, for-profit)
 - https://watstemthetparlement.nl/
 - http://search.politicalmashup.nl/
+- https://argu.co/nederland
 
 #### Related
 - http://www.nrc.nl/nieuws/2008/06/28/laat-via-internet-weten-wat-u-denkt-op-weg-naar-politiek-11564410-a984823
 - https://www.unwind.nl/en/projecthighlights/45/openkamertv/
 - http://www.digitalepioniers.nl/projecten/Open-Kamer/141/
 - https://www.derdekamer.nl/
+- https://openstate.eu/en/
